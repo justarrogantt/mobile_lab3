@@ -1,5 +1,13 @@
 enum TaskPriority { low, medium, high }
 
+extension TaskPriorityLabel on TaskPriority {
+  String get label => switch (this) {
+    TaskPriority.low => 'Низкий',
+    TaskPriority.medium => 'Средний',
+    TaskPriority.high => 'Высокий',
+  };
+}
+
 class Todo {
   final int id;
   final String title;

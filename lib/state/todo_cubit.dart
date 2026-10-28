@@ -35,8 +35,6 @@ class TodoCubit extends Cubit<TodoState> {
     update(todo.copyWith(isCompleted: !todo.isCompleted));
   }
 
-  // Фильтры и поиск: репозиторий не трогаем, меняем только state
-
   void setStatusFilter(StatusFilter filter) {
     emit(state.copyWith(statusFilter: filter));
   }
